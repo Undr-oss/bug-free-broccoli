@@ -1,0 +1,6 @@
+Commands:
+
+/opmode [value]
+/bubble
+/aimbot
+/ping [value]
